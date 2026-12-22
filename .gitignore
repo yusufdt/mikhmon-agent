@@ -1,0 +1,31 @@
+# Sensitive config (DO NOT COMMIT)
+include/db_config.php
+include/config.php
+include/.env
+genieacs/config.php
+
+# Backups / runtime data
+backups/
+cache/
+logs/
+tmp/
+*.log
+error_log
+*.backup_*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Vendor/temp
+node_modules/
+vendor/
+
+# Local env
+.env
+.env.*
+!.env.example
