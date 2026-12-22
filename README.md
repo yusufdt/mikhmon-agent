@@ -269,6 +269,7 @@ Sesuaikan path PHP dan path project dengan environment server.
 
 ### GenieACS (Opsional)
 - Jalankan GenieACS terpisah.
+- Salin `genieacs/config.example.php` menjadi `genieacs/config.php` lalu isi host/port/username/password server GenieACS Anda (`genieacs/config.php` tidak ikut di-commit demi keamanan).
 - Isi URL/username/password GenieACS di pengaturan billing/GenieACS aplikasi.
 
 ### Digiflazz (Opsional)
